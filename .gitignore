@@ -1,0 +1,8 @@
+# Secrets — NEVER commit
+.testnet-account.txt
+*.key
+*.mnemonic
+mnemonic*
+seed*.txt
+.env
+keybase/
