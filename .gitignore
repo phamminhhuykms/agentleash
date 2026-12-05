@@ -6,3 +6,6 @@ mnemonic*
 seed*.txt
 .env
 keybase/
+
+# Keybase password file — NEVER commit
+.keypass

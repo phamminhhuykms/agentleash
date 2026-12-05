@@ -17,6 +17,15 @@ enforced by the realm itself.
 - **Source verified:** the realm source file (`agentleash.gno`) in this
   repository is byte-for-byte identical to the source served on-chain
   (checked 5 December 2026 via the realm's `$source` page).
+- **Live demo activity:** leash #1 is active on the realm — created
+  5 December 2026 (tx `nqns76JdtntOvZhiahI6sRHDBpOR6xAwdFyqfqBNoWc=`),
+  funded with 5 GNOT (tx `TDl+kpd8V0I246+43mXJokbCJodSF9ShjtRjBK9Lhlk=`),
+  per-tx cap 2 GNOT / daily cap 4 GNOT. The agent has spent 1 GNOT
+  (tx `2SBJ5yHCnqUE3aNYZtgJGQ8QAOHM5ziT+D4R87nqSG8=`, visible in the
+  leash's on-chain spend history), and a 3 GNOT attempt was rejected
+  by the chain with `over per-transaction cap`. The leash stays active
+  with a 4 GNOT balance — open the realm link above and enter leash
+  ID `1` to inspect it.
 
 ## How it works
 
@@ -137,6 +146,8 @@ gno test ./agentleash
 ## Status and what's next
 
 Status: **deployed and live on Onyx** (see above); unit tests 7/7.
+A seeded demo leash (#1) with a real spend history is live on the
+realm for inspection.
 Next: per-agent named budgets, an on-chain log of *blocked* attempts
 (today a rejected spend simply reverts), and a small web console over
 the Render pages.
